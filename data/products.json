@@ -2,12 +2,8 @@
   {
     "id": "4",
     "name": "Anker PowerLine III Flow USB-C & USB-C ケーブル Anker絡まないケーブル 240W 結束バンド付き USB PD対応 シリコン素材採用 iPhone 17 / 16 / 15 / Galaxy iPad Pr",
-    "currentPrice": 16,
+    "currentPrice": 1000,
     "priceHistory": [
-      {
-        "date": "2026-11-21T19:00:25.405798+00:00",
-        "price": 1039
-      },
       {
         "date": "2026-11-22T10:40:25.233585+00:00",
         "price": 1077
@@ -123,6 +119,10 @@
       {
         "date": "2026-12-02T06:20:36.321956+00:00",
         "price": 16
+      },
+      {
+        "date": "2026-12-02T10:37:40.649028+00:00",
+        "price": 1000
       }
     ],
     "affiliateUrl": "https://www.amazon.co.jp/dp/B093L5CMMT?tag=xiora-22",
@@ -132,12 +132,8 @@
   {
     "id": "5",
     "name": "KIOXIA(キオクシア) 旧東芝メモリ microSD 128GB UHS-I Class10 (最大読出速度100MB/s) Nintendo Switch動作確認済 国内サポート正規品 メーカー保証5年 KLMEA128G",
-    "currentPrice": 12,
+    "currentPrice": 1000,
     "priceHistory": [
-      {
-        "date": "2026-11-21T19:00:27.455945+00:00",
-        "price": 1011
-      },
       {
         "date": "2026-11-22T10:40:27.338020+00:00",
         "price": 1000
@@ -253,6 +249,10 @@
       {
         "date": "2026-12-02T06:20:39.819025+00:00",
         "price": 12
+      },
+      {
+        "date": "2026-12-02T10:37:42.745440+00:00",
+        "price": 1000
       }
     ],
     "affiliateUrl": "https://www.amazon.co.jp/dp/B08PTPTMH5?tag=xiora-22",
@@ -262,12 +262,8 @@
   {
     "id": "6",
     "name": "Apple 11 インチ iPad (A16): 11 インチモデル、Liquid Retina ディスプレイ、128GB、Wi-Fi 6、12MP フロント/12MP バックカメラ、Touch ID、一日中使えるバ ッテリー - シルバー",
-    "currentPrice": 57339,
+    "currentPrice": 57270,
     "priceHistory": [
-      {
-        "date": "2026-11-21T19:00:29.506268+00:00",
-        "price": 57028
-      },
       {
         "date": "2026-11-22T10:40:29.916063+00:00",
         "price": 57029
@@ -383,6 +379,10 @@
       {
         "date": "2026-12-02T06:20:43.212194+00:00",
         "price": 57339
+      },
+      {
+        "date": "2026-12-02T10:37:44.841661+00:00",
+        "price": 57270
       }
     ],
     "affiliateUrl": "https://www.amazon.co.jp/dp/B0DZ7WF87P?tag=xiora-22",
@@ -392,12 +392,8 @@
   {
     "id": "7",
     "name": "Anker USB Type C ケーブル PowerLine USB-C & USB-A 3.0 ケーブル iPhone 17 / 16 / 15 /Xperia/Galaxy/LG/iPad Pro/MacBook その他 Android 等 U",
-    "currentPrice": 6,
+    "currentPrice": 1000,
     "priceHistory": [
-      {
-        "date": "2026-11-21T19:00:31.555968+00:00",
-        "price": 1122
-      },
       {
         "date": "2026-11-22T10:40:32.016228+00:00",
         "price": 1157
@@ -513,6 +509,10 @@
       {
         "date": "2026-12-02T06:20:46.699365+00:00",
         "price": 6
+      },
+      {
+        "date": "2026-12-02T10:37:46.928234+00:00",
+        "price": 1000
       }
     ],
     "affiliateUrl": "https://www.amazon.co.jp/dp/B071D8THD2?tag=xiora-22",
@@ -522,12 +522,8 @@
   {
     "id": "8",
     "name": "KIOXIA(キオクシア)【日本製】USBフラッシュメモリ 32GB USB2.0 国内サポート正規品 KLU202A032GL",
-    "currentPrice": 8,
+    "currentPrice": 1000,
     "priceHistory": [
-      {
-        "date": "2026-11-21T19:00:33.609959+00:00",
-        "price": 1000
-      },
       {
         "date": "2026-11-22T10:40:34.117609+00:00",
         "price": 1000
@@ -643,6 +639,10 @@
       {
         "date": "2026-12-02T06:20:50.236558+00:00",
         "price": 8
+      },
+      {
+        "date": "2026-12-02T10:37:49.100911+00:00",
+        "price": 1000
       }
     ],
     "affiliateUrl": "https://www.amazon.co.jp/dp/B0CBPF2ZJ1?tag=xiora-22",
