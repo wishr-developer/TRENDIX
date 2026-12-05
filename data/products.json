@@ -5,10 +5,6 @@
     "currentPrice": 1000,
     "priceHistory": [
       {
-        "date": "2026-11-24T13:14:19.058061+00:00",
-        "price": 27
-      },
-      {
         "date": "2026-11-24T19:47:55.102248+00:00",
         "price": 1000
       },
@@ -123,6 +119,10 @@
       {
         "date": "2026-12-04T20:38:55.438030+00:00",
         "price": 1000
+      },
+      {
+        "date": "2026-12-05T11:28:32.776306+00:00",
+        "price": 1000
       }
     ],
     "affiliateUrl": "https://www.amazon.co.jp/dp/B093L5CMMT?tag=xiora-22",
@@ -132,12 +132,8 @@
   {
     "id": "5",
     "name": "KIOXIA(キオクシア) 旧東芝メモリ microSD 128GB UHS-I Class10 (最大読出速度100MB/s) Nintendo Switch動作確認済 国内サポート正規品 メーカー保証5年 KLMEA128G",
-    "currentPrice": 1013,
+    "currentPrice": 1039,
     "priceHistory": [
-      {
-        "date": "2026-11-24T13:14:22.586130+00:00",
-        "price": 15
-      },
       {
         "date": "2026-11-24T19:47:57.196631+00:00",
         "price": 1000
@@ -253,6 +249,10 @@
       {
         "date": "2026-12-04T20:38:57.567839+00:00",
         "price": 1013
+      },
+      {
+        "date": "2026-12-05T11:28:34.874843+00:00",
+        "price": 1039
       }
     ],
     "affiliateUrl": "https://www.amazon.co.jp/dp/B08PTPTMH5?tag=xiora-22",
@@ -262,12 +262,8 @@
   {
     "id": "6",
     "name": "Apple 11 インチ iPad (A16): 11 インチモデル、Liquid Retina ディスプレイ、128GB、Wi-Fi 6、12MP フロント/12MP バックカメラ、Touch ID、一日中使えるバ ッテリー - シルバー",
-    "currentPrice": 57428,
+    "currentPrice": 57381,
     "priceHistory": [
-      {
-        "date": "2026-11-24T13:14:25.942623+00:00",
-        "price": 57159
-      },
       {
         "date": "2026-11-24T19:47:59.284903+00:00",
         "price": 57099
@@ -383,6 +379,10 @@
       {
         "date": "2026-12-04T20:38:59.685648+00:00",
         "price": 57428
+      },
+      {
+        "date": "2026-12-05T11:28:36.979617+00:00",
+        "price": 57381
       }
     ],
     "affiliateUrl": "https://www.amazon.co.jp/dp/B0DZ7WF87P?tag=xiora-22",
@@ -392,12 +392,8 @@
   {
     "id": "7",
     "name": "Anker USB Type C ケーブル PowerLine USB-C & USB-A 3.0 ケーブル iPhone 17 / 16 / 15 /Xperia/Galaxy/LG/iPad Pro/MacBook その他 Android 等 U",
-    "currentPrice": 1058,
+    "currentPrice": 1146,
     "priceHistory": [
-      {
-        "date": "2026-11-24T13:14:29.481970+00:00",
-        "price": 6
-      },
       {
         "date": "2026-11-24T19:48:01.374232+00:00",
         "price": 1000
@@ -513,6 +509,10 @@
       {
         "date": "2026-12-04T20:39:01.796771+00:00",
         "price": 1058
+      },
+      {
+        "date": "2026-12-05T11:28:39.087443+00:00",
+        "price": 1146
       }
     ],
     "affiliateUrl": "https://www.amazon.co.jp/dp/B071D8THD2?tag=xiora-22",
@@ -524,10 +524,6 @@
     "name": "KIOXIA(キオクシア)【日本製】USBフラッシュメモリ 32GB USB2.0 国内サポート正規品 KLU202A032GL",
     "currentPrice": 1317,
     "priceHistory": [
-      {
-        "date": "2026-11-24T13:14:32.979751+00:00",
-        "price": 10
-      },
       {
         "date": "2026-11-24T19:48:03.470440+00:00",
         "price": 1000
@@ -642,6 +638,10 @@
       },
       {
         "date": "2026-12-04T20:39:03.918233+00:00",
+        "price": 1317
+      },
+      {
+        "date": "2026-12-05T11:28:41.198983+00:00",
         "price": 1317
       }
     ],
